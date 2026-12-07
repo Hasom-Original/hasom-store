@@ -1,0 +1,10 @@
+{
+  "apps": [
+    {
+      "name": "My First App",
+      "desc": "Пример приложения из магазина Hasom-OS",
+      "filename": "my_app.py",
+      "url": "https://raw.githubusercontent.com/ТВОЙ_НИК/hasom-store/main/my_app.py"
+    }
+  ]
+}
